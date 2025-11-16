@@ -1,0 +1,32 @@
+DEMO STEPS – ATM SIMULATION (JAVA)
+
+1. Compile the project:
+   javac --release 20 -d out src/com/atm/*.java
+
+2. Run the system:
+   java -cp out com.atm.Main
+
+3. User Demo:
+   - Login with username: user1
+   - PIN: 1234
+   - Try:
+       > Balance inquiry
+       > Deposit 100
+       > Withdraw 50
+       > Mini-statement
+       > Change PIN
+
+4. Admin Demo:
+   - Login with username: admin
+   - PIN: 0000
+   - Actions:
+       > Create new users
+       > List all users
+
+5. Data Check:
+   - Open “data/accounts.txt”
+   - Confirm that deposits, withdrawals, and PIN changes are saved.
+
+6. Ending Demo:
+   - Logout
+   - Exit application
